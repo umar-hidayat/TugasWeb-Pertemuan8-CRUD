@@ -12,8 +12,8 @@ Proyek aplikasi web inventaris barang sederhana berbasis PHP Native menggunakan 
 5. **Keamanan**: Pencegahan SQL Injection via Prepared Statements dan sanitasi output HTML dengan `htmlspecialchars()`.
 
 ## Tumpukan Teknologi (Tech Stack)
-- **Language**: PHP 8.x
-- **Database**: MySQL Server 8.x
+- **Language**: PHP 8.4
+- **Database**: MySQL Server 8.4
 - **Driver DB**: PDO MySQL
 - **Web Server**: PHP Built-in Development Server
 - **Client/Tools**: Linux Ubuntu CLI, VS Code
